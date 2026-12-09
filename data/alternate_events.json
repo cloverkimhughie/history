@@ -1,0 +1,911 @@
+{
+  "schemaVersion": "1.0",
+  "campaign": {
+    "id": "joseon-1873",
+    "title": "조선, 갈림길",
+    "startYear": 1873,
+    "endYear": 1898,
+    "playerRole": "고종",
+    "turnModel": "monthly-planned",
+    "status": "design-draft"
+  },
+  "notes": [
+    "이 파일의 alternate-fiction 사건은 모두 게임용 창작 설정이며 실제 역사 사건이 아니다.",
+    "연도 범위는 발생 가능 시기이며 고정 발생 일정이 아니다.",
+    "실제 역사 기준점은 historicalReference 배열에서 별도로 관리한다.",
+    "현재 index.html의 구현과 연결하기 전에는 기존 노드 ID나 저장 형식을 변경하지 않는다."
+  ],
+  "historicalReference": [
+    {
+      "year": 1873,
+      "event": "고종 친정 시작",
+      "classification": "historical-reference"
+    },
+    {
+      "year": 1875,
+      "event": "운요호 사건",
+      "classification": "historical-reference"
+    },
+    {
+      "year": 1876,
+      "event": "강화도 조약",
+      "classification": "historical-reference"
+    },
+    {
+      "year": 1882,
+      "event": "임오군란",
+      "classification": "historical-reference"
+    },
+    {
+      "year": 1884,
+      "event": "갑신정변",
+      "classification": "historical-reference"
+    },
+    {
+      "year": 1894,
+      "event": "동학농민운동 및 청일전쟁",
+      "classification": "historical-reference"
+    },
+    {
+      "year": 1895,
+      "event": "을미사변",
+      "classification": "historical-reference"
+    }
+  ],
+  "events": [
+    {
+      "id": "alt_1873_court_three_documents",
+      "title": "어전의 세 문서",
+      "yearStart": 1873,
+      "yearEnd": 1873,
+      "classification": "alternate-fiction",
+      "category": "domestic",
+      "summary": "군영 장비·지방 재정·해안 정세 보고가 한꺼번에 올라오며 첫 국정 우선순위를 정한다.",
+      "triggers": [
+        "campaign_start"
+      ],
+      "actors": [
+        "court",
+        "military",
+        "local_officials"
+      ],
+      "choices": [
+        "내정 정비 우선",
+        "외교 정보 수집",
+        "해안 방비 우선"
+      ],
+      "historicalNote": "게임 도입을 위한 창작 사건."
+    },
+    {
+      "id": "alt_1874_sea_gate_mission",
+      "title": "해문별차 파견 논의",
+      "yearStart": 1874,
+      "yearEnd": 1875,
+      "classification": "alternate-fiction",
+      "category": "diplomacy",
+      "summary": "역관과 사절을 통해 외국의 통상 조건과 기술 정보를 조사할지 결정한다.",
+      "triggers": [
+        "court_opens_diplomatic_review"
+      ],
+      "actors": [
+        "court",
+        "interpreters",
+        "foreign_states"
+      ],
+      "choices": [
+        "복수 국가에 정보 사절 파견",
+        "한 국가와 우선 접촉",
+        "파견 보류"
+      ],
+      "historicalNote": "가상 사절단 및 가상 교섭."
+    },
+    {
+      "id": "alt_1875_western_technology_talks",
+      "title": "태서기기 수입 교섭",
+      "yearStart": 1875,
+      "yearEnd": 1876,
+      "classification": "alternate-fiction",
+      "category": "economy",
+      "summary": "유럽 기술·기계 도입을 논의하되 교관 비용, 유지 보수, 관세권을 둘러싸고 의견이 갈린다.",
+      "triggers": [
+        "technical_information_available"
+      ],
+      "actors": [
+        "court",
+        "finance_office",
+        "foreign_merchants"
+      ],
+      "choices": [
+        "기술자·교사 계약",
+        "군수 장비 우선 구매",
+        "교섭 보류"
+      ],
+      "historicalNote": "가상의 기술 도입 교섭."
+    },
+    {
+      "id": "alt_1875_pacific_letters",
+      "title": "태평양 국서 왕복",
+      "yearStart": 1875,
+      "yearEnd": 1876,
+      "classification": "alternate-fiction",
+      "category": "diplomacy",
+      "summary": "미국과의 공식 접촉 가능성을 탐색하고 통상과 군사적 보호의 차이를 확인한다.",
+      "triggers": [
+        "american_contact_route"
+      ],
+      "actors": [
+        "court",
+        "american_diplomats",
+        "interpreters"
+      ],
+      "choices": [
+        "통상 협상",
+        "우호 관계 탐색",
+        "제안 보류"
+      ],
+      "historicalNote": "게임 내 가상 교섭 경로."
+    },
+    {
+      "id": "alt_1875_northern_trade_protocol",
+      "title": "북변 통상 의정",
+      "yearStart": 1875,
+      "yearEnd": 1877,
+      "classification": "alternate-fiction",
+      "category": "diplomacy",
+      "summary": "러시아와 국경 교역 및 항구 이용 문제를 논의하며 협력의 대가와 관할권을 검토한다.",
+      "triggers": [
+        "russian_contact_route"
+      ],
+      "actors": [
+        "court",
+        "russian_diplomats",
+        "northern_officials"
+      ],
+      "choices": [
+        "교역 협상",
+        "항구 조건 재협상",
+        "교섭 중단"
+      ],
+      "historicalNote": "가상 북방 외교 경로."
+    },
+    {
+      "id": "alt_1875_dongnae_audience",
+      "title": "동래 접견 의례 논쟁",
+      "yearStart": 1875,
+      "yearEnd": 1876,
+      "classification": "alternate-fiction",
+      "category": "diplomacy",
+      "summary": "일본 사절 접견 의전과 조약 협상 권한을 어디까지 허용할지 논쟁한다.",
+      "triggers": [
+        "japan_contact_route"
+      ],
+      "actors": [
+        "court",
+        "japanese_mission",
+        "interpreters"
+      ],
+      "choices": [
+        "공식 접견",
+        "비공식 탐문",
+        "접견 연기"
+      ],
+      "historicalNote": "가상 외교 사건."
+    },
+    {
+      "id": "alt_1875_ganghwa_coastal_order",
+      "title": "강화 해문 경계령",
+      "yearStart": 1875,
+      "yearEnd": 1876,
+      "classification": "alternate-fiction",
+      "category": "military",
+      "summary": "해안 방어를 강화할지, 외교적 충돌을 피하기 위한 현장 지침을 먼저 마련할지 선택한다.",
+      "triggers": [
+        "coastal_tension"
+      ],
+      "actors": [
+        "military",
+        "local_officials",
+        "court"
+      ],
+      "choices": [
+        "해안 경계 강화",
+        "현장 교섭 지침",
+        "양쪽 병행"
+      ],
+      "historicalNote": "운요호 사건과 혼동하지 말 것. 게임용 가상 대응 사건."
+    },
+    {
+      "id": "alt_1877_special_technology_office",
+      "title": "별기기국 설치 논의",
+      "yearStart": 1877,
+      "yearEnd": 1879,
+      "classification": "alternate-fiction",
+      "category": "administration",
+      "summary": "기계·통신·군수 관련 지식을 조사하고 기술 도입을 관리할 기관을 설치할지 논의한다.",
+      "triggers": [
+        "reform_capacity"
+      ],
+      "actors": [
+        "court",
+        "reform_officials",
+        "military"
+      ],
+      "choices": [
+        "기관 설치",
+        "기존 관청에 업무 배정",
+        "민간 기술자 활용"
+      ],
+      "historicalNote": "가상 관청 및 정책."
+    },
+    {
+      "id": "alt_1878_interpreter_school",
+      "title": "역관학교 설립 청원",
+      "yearStart": 1878,
+      "yearEnd": 1880,
+      "classification": "alternate-fiction",
+      "category": "education",
+      "summary": "외국어와 국제 문서 해독 능력을 갖춘 인력을 양성할지 결정한다.",
+      "triggers": [
+        "diplomatic_activity"
+      ],
+      "actors": [
+        "interpreters",
+        "court",
+        "scholars"
+      ],
+      "choices": [
+        "학교 설립",
+        "기존 역관 교육 확대",
+        "유학생 파견"
+      ],
+      "historicalNote": "가상 교육 정책."
+    },
+    {
+      "id": "alt_1879_transport_tax_revision",
+      "title": "삼남전운 개정안",
+      "yearStart": 1879,
+      "yearEnd": 1881,
+      "classification": "alternate-fiction",
+      "category": "finance",
+      "summary": "지방 세곡 운송과 징수 과정의 비효율과 부담을 줄일 방안을 검토한다.",
+      "triggers": [
+        "fiscal_review"
+      ],
+      "actors": [
+        "finance_office",
+        "local_officials",
+        "merchants"
+      ],
+      "choices": [
+        "운송 제도 개편",
+        "징수 감사",
+        "지역별 시범 운영"
+      ],
+      "historicalNote": "가상 재정·행정 정책."
+    },
+    {
+      "id": "alt_1881_pay_dispute",
+      "title": "군영급료 정산 파동",
+      "yearStart": 1881,
+      "yearEnd": 1882,
+      "classification": "alternate-fiction",
+      "category": "military",
+      "summary": "군영 급료와 보급 문제가 정치적 갈등으로 번진다. 군제·재정 선택에 따라 별도의 위기 경로가 형성된다.",
+      "triggers": [
+        "military_pay_arrears"
+      ],
+      "actors": [
+        "military",
+        "finance_office",
+        "court"
+      ],
+      "choices": [
+        "체불 정산",
+        "군제 개편과 병행",
+        "책임자 조사"
+      ],
+      "historicalNote": "임오군란의 재현이 아닌 가상 사건."
+    },
+    {
+      "id": "alt_1882_capital_garrison_reform",
+      "title": "도성 군영 통합 논쟁",
+      "yearStart": 1882,
+      "yearEnd": 1884,
+      "classification": "alternate-fiction",
+      "category": "military",
+      "summary": "군영 통합과 지휘 체계 개편을 추진할 때 기존 군영의 이해관계와 반발을 조정한다.",
+      "triggers": [
+        "military_reform_proposed"
+      ],
+      "actors": [
+        "military",
+        "court",
+        "conservative_officials"
+      ],
+      "choices": [
+        "단계적 통합",
+        "통합 보류",
+        "별도 지휘 체계 유지"
+      ],
+      "historicalNote": "가상 군제 개혁 경로."
+    },
+    {
+      "id": "alt_1882_market_trade_dispute",
+      "title": "한성시전 통상 분쟁",
+      "yearStart": 1880,
+      "yearEnd": 1883,
+      "classification": "alternate-fiction",
+      "category": "economy",
+      "summary": "외국 상인의 상업 활동과 기존 상권의 권리, 시장 질서를 조정한다.",
+      "triggers": [
+        "trade_access_expands"
+      ],
+      "actors": [
+        "merchants",
+        "foreign_merchants",
+        "local_officials"
+      ],
+      "choices": [
+        "상업 규칙 마련",
+        "기존 상권 보호",
+        "개방 범위 재협상"
+      ],
+      "historicalNote": "가상 경제 사건."
+    },
+    {
+      "id": "alt_1883_bureau_reform",
+      "title": "계미관제 시정안",
+      "yearStart": 1883,
+      "yearEnd": 1885,
+      "classification": "alternate-fiction",
+      "category": "administration",
+      "summary": "관청의 업무와 권한을 재배치하고 새로운 행정 기능을 마련할지 결정한다.",
+      "triggers": [
+        "administrative_review"
+      ],
+      "actors": [
+        "court",
+        "reform_officials",
+        "conservative_officials"
+      ],
+      "choices": [
+        "관제 개편",
+        "부분 개편",
+        "현행 유지"
+      ],
+      "historicalNote": "가상 행정 개혁안."
+    },
+    {
+      "id": "alt_1883_school_plan",
+      "title": "신식학교 합동 설립안",
+      "yearStart": 1883,
+      "yearEnd": 1885,
+      "classification": "alternate-fiction",
+      "category": "education",
+      "summary": "외국어·산술·측량·국제법 등 실무 교육을 도입할지 논의한다.",
+      "triggers": [
+        "education_budget_available"
+      ],
+      "actors": [
+        "court",
+        "scholars",
+        "reform_officials"
+      ],
+      "choices": [
+        "공립 학교 설립",
+        "지역 학교 지원",
+        "유학생 파견"
+      ],
+      "historicalNote": "가상 교육 정책."
+    },
+    {
+      "id": "alt_1884_hanseong_political_council",
+      "title": "한성 정국 조정 회의",
+      "yearStart": 1884,
+      "yearEnd": 1886,
+      "classification": "alternate-fiction",
+      "category": "politics",
+      "summary": "급진적 개혁 추진, 점진적 개혁, 기존 관료와의 타협 사이에서 권력 구조를 조정한다.",
+      "triggers": [
+        "political_faction_tension"
+      ],
+      "actors": [
+        "court",
+        "reform_faction",
+        "conservative_faction"
+      ],
+      "choices": [
+        "개혁안 일괄 추진",
+        "단계적 타협",
+        "인사 재편"
+      ],
+      "historicalNote": "갑신정변을 재현한 사건이 아닌 가상 정치 사건."
+    },
+    {
+      "id": "alt_1884_palace_guard_reorganization",
+      "title": "궁성 시위대 재편안",
+      "yearStart": 1884,
+      "yearEnd": 1886,
+      "classification": "alternate-fiction",
+      "category": "military",
+      "summary": "궁성 경비와 군 지휘 체계를 재정비하고 왕실 경호와 군부의 권한을 조정한다.",
+      "triggers": [
+        "palace_security_review"
+      ],
+      "actors": [
+        "court",
+        "military"
+      ],
+      "choices": [
+        "경비 체계 개편",
+        "군 지휘권 재조정",
+        "현행 유지"
+      ],
+      "historicalNote": "가상 군사·왕실 정책."
+    },
+    {
+      "id": "alt_1886_joint_mediation",
+      "title": "삼국 공동중재 제안",
+      "yearStart": 1884,
+      "yearEnd": 1887,
+      "classification": "alternate-fiction",
+      "category": "diplomacy",
+      "summary": "주변국 사이 긴장이 높아졌을 때 제3국 중재를 요청할지 직접 협상할지 결정한다.",
+      "triggers": [
+        "regional_tension_high"
+      ],
+      "actors": [
+        "court",
+        "qing",
+        "japan",
+        "third_party_power"
+      ],
+      "choices": [
+        "중재 요청",
+        "직접 회담",
+        "중립 선언"
+      ],
+      "historicalNote": "가상 외교 제안."
+    },
+    {
+      "id": "alt_1886_telegraph_network",
+      "title": "경인전선 부설 논의",
+      "yearStart": 1886,
+      "yearEnd": 1889,
+      "classification": "alternate-fiction",
+      "category": "infrastructure",
+      "summary": "통신망 설치의 비용과 군사·행정·상업적 효용을 검토한다.",
+      "triggers": [
+        "infrastructure_budget"
+      ],
+      "actors": [
+        "court",
+        "technical_officials",
+        "merchants"
+      ],
+      "choices": [
+        "전선 부설",
+        "단계적 시범",
+        "사업 연기"
+      ],
+      "historicalNote": "가상 기반 시설 정책."
+    },
+    {
+      "id": "alt_1887_machine_office",
+      "title": "광무기계국 설립안",
+      "yearStart": 1887,
+      "yearEnd": 1890,
+      "classification": "alternate-fiction",
+      "category": "industry",
+      "summary": "기술자 양성, 기계 수리, 소규모 제조 기반을 마련할지 결정한다.",
+      "triggers": [
+        "technical_training_available"
+      ],
+      "actors": [
+        "court",
+        "craftspeople",
+        "reform_officials"
+      ],
+      "choices": [
+        "기계국 설치",
+        "민간 공방 지원",
+        "기술자 초빙"
+      ],
+      "historicalNote": "가상 산업 정책."
+    },
+    {
+      "id": "alt_1887_modern_accounting",
+      "title": "호조 신식회계 시범안",
+      "yearStart": 1887,
+      "yearEnd": 1891,
+      "classification": "alternate-fiction",
+      "category": "finance",
+      "summary": "세입·세출을 정리하고 중앙 재정의 투명성과 징수 효율을 높이려 한다.",
+      "triggers": [
+        "finance_reform_proposed"
+      ],
+      "actors": [
+        "finance_office",
+        "local_officials",
+        "court"
+      ],
+      "choices": [
+        "시범 회계 도입",
+        "전국 확대",
+        "감사 강화"
+      ],
+      "historicalNote": "가상 재정 정책."
+    },
+    {
+      "id": "alt_1888_local_reporting",
+      "title": "지방관찰 보고제 개편",
+      "yearStart": 1888,
+      "yearEnd": 1892,
+      "classification": "alternate-fiction",
+      "category": "administration",
+      "summary": "지방 행정의 보고 체계와 중앙 감독을 강화할지 지방 자율성을 보장할지 논의한다.",
+      "triggers": [
+        "local_governance_review"
+      ],
+      "actors": [
+        "local_officials",
+        "court",
+        "local_elites"
+      ],
+      "choices": [
+        "중앙 보고 강화",
+        "지방 자율 확대",
+        "절충안"
+      ],
+      "historicalNote": "가상 행정 정책."
+    },
+    {
+      "id": "alt_1890_grain_price_report",
+      "title": "삼남곡가 급등 보고",
+      "yearStart": 1890,
+      "yearEnd": 1893,
+      "classification": "alternate-fiction",
+      "category": "society",
+      "summary": "곡가 상승의 복합 원인을 조사하고 구휼과 시장 개입을 논의한다.",
+      "triggers": [
+        "food_supply_stress"
+      ],
+      "actors": [
+        "local_officials",
+        "merchants",
+        "court",
+        "communities"
+      ],
+      "choices": [
+        "구휼미 방출",
+        "운송·유통 개선",
+        "세금 감면"
+      ],
+      "historicalNote": "가상 사회·경제 사건."
+    },
+    {
+      "id": "alt_1891_religious_movement_policy",
+      "title": "동학 교도 처우 논의",
+      "yearStart": 1891,
+      "yearEnd": 1893,
+      "classification": "alternate-fiction",
+      "category": "society",
+      "summary": "종교·사회 운동에 대한 탄압, 대화, 지방 행정 개혁 중 대응 방향을 결정한다.",
+      "triggers": [
+        "local_petitions_increase"
+      ],
+      "actors": [
+        "court",
+        "local_officials",
+        "religious_communities"
+      ],
+      "choices": [
+        "대화와 청원 조사",
+        "지방관 교체",
+        "강경 대응"
+      ],
+      "historicalNote": "실제 동학농민운동과 구분되는 사전 단계의 가상 정책 사건."
+    },
+    {
+      "id": "alt_1894_local_petition_settlement",
+      "title": "전주 민정 수습 교섭",
+      "yearStart": 1894,
+      "yearEnd": 1895,
+      "classification": "alternate-fiction",
+      "category": "politics",
+      "summary": "지방의 요구에 군사 대응만 할지 폐정 개혁과 협상을 병행할지 결정한다.",
+      "triggers": [
+        "local_unrest"
+      ],
+      "actors": [
+        "court",
+        "local_communities",
+        "local_officials"
+      ],
+      "choices": [
+        "개혁 교섭",
+        "군사적 질서 회복",
+        "관민 합동 조사"
+      ],
+      "historicalNote": "동학농민운동과 관련된 실제 역사적 맥락을 참고한 가상 분기 사건."
+    },
+    {
+      "id": "alt_1894_east_asia_mediation",
+      "title": "동아시아 공동중재 회담",
+      "yearStart": 1894,
+      "yearEnd": 1896,
+      "classification": "alternate-fiction",
+      "category": "diplomacy",
+      "summary": "주변국의 군사 개입 가능성이 높아지는 상황에서 국제 중재를 모색한다.",
+      "triggers": [
+        "regional_military_crisis"
+      ],
+      "actors": [
+        "court",
+        "qing",
+        "japan",
+        "other_powers"
+      ],
+      "choices": [
+        "공동중재 제안",
+        "양자 외교",
+        "중립 입장 표명"
+      ],
+      "historicalNote": "가상 외교 사건."
+    },
+    {
+      "id": "alt_1895_command_autonomy",
+      "title": "한성 군령 독립 선언안",
+      "yearStart": 1895,
+      "yearEnd": 1897,
+      "classification": "alternate-fiction",
+      "category": "military",
+      "summary": "외국 군사 고문과 국내 군 지휘권의 범위를 재정립한다.",
+      "triggers": [
+        "foreign_military_advisers_present"
+      ],
+      "actors": [
+        "court",
+        "military",
+        "foreign_missions"
+      ],
+      "choices": [
+        "국내 지휘권 명문화",
+        "공동 지휘 협정",
+        "고문단 재협상"
+      ],
+      "historicalNote": "가상 군사·외교 정책."
+    },
+    {
+      "id": "alt_1895_royal_security_protocol",
+      "title": "왕실 안전 보장 의정",
+      "yearStart": 1895,
+      "yearEnd": 1897,
+      "classification": "alternate-fiction",
+      "category": "royal",
+      "summary": "왕실 안전과 외교적 자율성을 어떤 방식으로 확보할지 협상한다.",
+      "triggers": [
+        "palace_security_crisis"
+      ],
+      "actors": [
+        "court",
+        "foreign_missions",
+        "military"
+      ],
+      "choices": [
+        "국내 경호 강화",
+        "외교적 보장 협의",
+        "다자 감시 요청"
+      ],
+      "historicalNote": "가상 왕실·외교 사건."
+    },
+    {
+      "id": "alt_1896_council_reform",
+      "title": "국정개혁 의회 설치안",
+      "yearStart": 1896,
+      "yearEnd": 1898,
+      "classification": "alternate-fiction",
+      "category": "politics",
+      "summary": "자문 기구, 제한적 의회, 입헌 체제 등 권력 분담의 수준을 결정한다.",
+      "triggers": [
+        "reform_support_sufficient"
+      ],
+      "actors": [
+        "court",
+        "political_factions",
+        "scholars"
+      ],
+      "choices": [
+        "자문 의회 설치",
+        "제한적 입법 기구",
+        "입헌 개혁안 공론화"
+      ],
+      "historicalNote": "가상 정치 개혁안."
+    },
+    {
+      "id": "alt_1897_eastern_neutrality",
+      "title": "동방중립 선언 논의",
+      "yearStart": 1897,
+      "yearEnd": 1898,
+      "classification": "alternate-fiction",
+      "category": "diplomacy",
+      "summary": "주변국 갈등 속에서 중립 선언의 조건과 이를 뒷받침할 외교·방위 역량을 검토한다.",
+      "triggers": [
+        "balanced_diplomacy",
+        "defensive_capacity"
+      ],
+      "actors": [
+        "court",
+        "foreign_states",
+        "military"
+      ],
+      "choices": [
+        "중립 선언",
+        "중재 외교",
+        "방위 협정"
+      ],
+      "historicalNote": "가상 외교 노선."
+    },
+    {
+      "id": "alt_1898_national_strength_plan",
+      "title": "국권자강 10개년 의정",
+      "yearStart": 1898,
+      "yearEnd": 1898,
+      "classification": "alternate-fiction",
+      "category": "ending",
+      "summary": "군사·교육·산업·재정의 우선순위를 정리하고 다음 시대의 국가 운영 방향을 결정한다.",
+      "triggers": [
+        "campaign_late_game"
+      ],
+      "actors": [
+        "court",
+        "political_factions",
+        "finance_office",
+        "military"
+      ],
+      "choices": [
+        "교육·산업 우선",
+        "국방·외교 우선",
+        "균형 투자"
+      ],
+      "historicalNote": "가상 결말 및 후속 캠페인 분기."
+    }
+  ],
+  "dynamicEvents": [
+    {
+      "id": "dyn_interpreter_conflicting_report",
+      "title": "역관의 엇갈린 전문",
+      "category": "information",
+      "triggers": [
+        "single_source_diplomacy"
+      ],
+      "summary": "서로 다른 경로에서 상충하는 외교 보고가 도착한다.",
+      "choices": [
+        "교차 검증",
+        "우선 보고에 따라 행동",
+        "추가 사절 파견"
+      ]
+    },
+    {
+      "id": "dyn_grain_transport_delay",
+      "title": "세곡 운송 지체 보고",
+      "category": "administration",
+      "triggers": [
+        "transport_capacity_low"
+      ],
+      "summary": "지방 세곡의 운송이 늦어져 재정과 구휼에 차질이 생긴다.",
+      "choices": [
+        "운송 개선",
+        "지방관 조사",
+        "긴급 구휼"
+      ]
+    },
+    {
+      "id": "dyn_armory_ledger_gap",
+      "title": "군기 수리 장부 누락",
+      "category": "military",
+      "triggers": [
+        "military_spending_audit"
+      ],
+      "summary": "군기 수리 예산과 실제 보급 기록 사이에 차이가 발견된다.",
+      "choices": [
+        "회계 감사",
+        "보급 우선",
+        "담당자 교체"
+      ]
+    },
+    {
+      "id": "dyn_merchant_port_petition",
+      "title": "상단의 항구 사용 청원",
+      "category": "economy",
+      "triggers": [
+        "trade_access_expands"
+      ],
+      "summary": "상인들이 항구 이용 규칙과 거래 안정성을 요구한다.",
+      "choices": [
+        "상업 규칙 마련",
+        "기존 상권 보호",
+        "개방 범위 재협상"
+      ]
+    },
+    {
+      "id": "dyn_ministers_joint_memorial",
+      "title": "조정 대신의 연명 상소",
+      "category": "politics",
+      "triggers": [
+        "policy_opposition_cohesion"
+      ],
+      "summary": "정책에 반대하는 대신들이 공동 상소를 올린다.",
+      "choices": [
+        "타협",
+        "인사 조정",
+        "정책 강행"
+      ]
+    },
+    {
+      "id": "dyn_foreign_envoy_private_audience",
+      "title": "외국 공사의 비공개 면담 요청",
+      "category": "diplomacy",
+      "triggers": [
+        "diplomatic_relationship_established"
+      ],
+      "summary": "외국 공사가 공식 회담과 별도로 비공개 면담을 요청한다.",
+      "choices": [
+        "비공식 면담",
+        "공식 접견으로 전환",
+        "요청 거절"
+      ]
+    },
+    {
+      "id": "dyn_local_scholars_petition",
+      "title": "지방 유생의 향약 재건 청원",
+      "category": "society",
+      "triggers": [
+        "local_autonomy_debate"
+      ],
+      "summary": "지방 유생들이 향촌 규약과 자치 권한의 회복을 청원한다.",
+      "choices": [
+        "청원 수용",
+        "지방관 중재",
+        "중앙 통제 유지"
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "id": "end_constitutional_self_strengthening",
+      "title": "자강입헌의 길",
+      "tone": "reform-and-consensus"
+    },
+    {
+      "id": "end_open_ports_pragmatic_diplomacy",
+      "title": "해문개방과 실리외교",
+      "tone": "trade-and-gradual-reform"
+    },
+    {
+      "id": "end_eastern_neutrality",
+      "title": "동방중립의 서약",
+      "tone": "armed-neutrality"
+    },
+    {
+      "id": "end_military_state",
+      "title": "군영국가의 그림자",
+      "tone": "military-priority-cost"
+    },
+    {
+      "id": "end_debt_bound_modernization",
+      "title": "차관에 묶인 근대화",
+      "tone": "foreign-debt-dependence"
+    },
+    {
+      "id": "end_incomplete_reform",
+      "title": "개혁의 미완",
+      "tone": "political-deadlock"
+    },
+    {
+      "id": "end_isolated_palace",
+      "title": "궁성의 고립",
+      "tone": "centralization-and-isolation"
+    }
+  ]
+}
